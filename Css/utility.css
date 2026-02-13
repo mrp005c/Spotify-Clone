@@ -1,0 +1,77 @@
+.border{
+    border: 2px solid red;
+    margin: 2px;
+}
+
+.flex-jc-ai_cc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.flex-jc-ai_ss{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.flex-jc-ai_sc{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.flex-jc-ai_sb{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.flex-jc_sb{
+    display: flex;
+    justify-content: space-between;
+}
+.flex-jc-ai_sa{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.flex-jc{
+    display: flex;
+    justify-content: center;
+}
+
+.flex{
+    display: flex;
+}
+
+.jus-con{
+    justify-content: center;
+}
+
+.align-items{
+    align-items: center;
+}
+
+.v-line{
+    width: 2px;
+    height: 80%;
+    background-color: rgb(201, 190, 190);
+}
+.h_line{
+    height:1px;
+    width:100%;
+    background-color: rgb(133, 107, 107);
+}
+
+.logo_size{
+    height: 16px;
+}
+
+.r_header  h1,.r_header h2,.r_header h3,.r_header h4,.r_header  h5,.r_header p {
+    cursor: pointer;
+    transition: all 100ms ease;
+}
+
+.r_header h1:hover,.r_header h2:hover,.r_header h3:hover, .r_header h4:hover, h5:hover,.r_header p:hover {
+cursor: pointer;
+text-decoration: underline 3px rgb(183, 175, 175);
+text-underline-offset: 5px;
+}
+

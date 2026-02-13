@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="shortcut icon" href="icons/spotify_logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/utility.css">
+</head>
+
+<body>
+    <div class="main-grid-container">
+
+        <!-- black background -->
+<div class="uni_btn" id="uni_btn"></div>
+        <!-- nav bar is start form here              -->
+        <div class="nav">
+            <div class="logo flex">
+                <img src="icons/spotify_logo.svg" alt="">
+            </div>
+             <!-- left button  -->
+            <div class="left_cont_btn">
+                <img src="icons/right_arrow.svg" alt="">
+            </div>
+            
+            <div class="home flex">
+                <div class="h_logo flex-jc-ai_cc"><button class="flex-jc-ai_cc"><img src="icons/home.svg" alt=""></button></div>
+                <div class="h_logo search_btn "><button class="flex-jc-ai_cc"><img src="icons/search.svg" alt=""></button></div>
+                <div class="inp">
+                    <img src="icons/search.svg" alt="">
+                    <input class="" type="search" name="" id="search_input" placeholder="What do you want to play?">
+                    <div class="v-line"></div>
+                    <img src="icons/borwse.svg" alt="">
+                </div>
+            </div>
+            
+            <div class="hamb_ber "><img src="icons/hamberger.svg" alt=""></div>
+            <div class="nav_r flex-jc-ai_cc">
+                <div class="psd_button flex-jc-ai_cc">
+                    <button class="">Premium</button>
+                    <button>Support</button>
+                    <button>Download</button>
+                </div>
+                <div class="v-line"></div>
+                <div class="isl_button flex-jc-ai_cc">
+                    <button><img class="logo_size" src="icons/download.svg" alt="">&nbsp; Install App</button>
+                    <button>Sign Up</button>
+                    <button class="login">Log In</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Left container  is start form here           -->
+        <div class="left-cont flex">
+            <div class="get_easy">
+                <div class="library flex-jc-ai_sb">
+                    <h4>Your Library</h4>
+                    <div class="plus flex-jc-ai_cc">
+                        <img src="icons/plus.svg" alt="plus">
+                    </div>
+                </div>
+
+                <div class="song_items_list">
+                    <h4>Songs List</h4>
+                    <ul class="song_ul">
+                        <li class="song_ul_li">
+                            <img src="icons/music.svg" alt="">
+                            <div class="info">
+                                <div class="song_title">Song name</div>
+                                <div class="song_artist">Song Artist</div>
+                            </div>
+                            <div class="play_now">Play now <img src="icons/play.svg" alt=""></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="playlist">
+                    <div class="box_cre create_pl">
+                        <h4>Create your first playlist </h4>
+                        <p>It's easy, we'll help you</p>
+                        <button>Create playlist</button>
+                    </div>
+                    <div class=" box_cre podcasts">
+                        <h4>Let's find some podcasts to follow</h4>
+                        <p>We'll keep you updated on new episodes</p>
+                        <button>Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+            <div class="left_footer ">
+                <ul class="lf-items flex">
+                    <li>Legal</li>
+                    <li>Safety & Privacy Center</li>
+                    <li>Privacy Policy</li>
+                    <li>Cookies</li>
+                    <li>About Ads</li>
+                    <li>Accessibility</li>
+                </ul>
+                <p>Cookies</p>
+
+                <div class="lang flex-jc-ai_cc">
+                    <img src="icons/earth_america.svg" alt="">
+                    English
+                </div>
+            </div>
+
+
+        </div> <!-- left end -->
+
+        <!-- right container  is start form here           -->
+        <div class="right-cont">
+
+            <!-- Trending now -->
+            <section class="section_local  flex-jc-ai_sa">
+                <div class="r_header flex-jc-ai_sb">
+                    <h2>Your Playlist </h2>
+                    <p>Show More</p>
+                </div>
+                <button class="scrl_btn right_scrl" id=""><img src="icons/chevron-right.svg" alt=""></button>
+                <button class="scrl_btn left_scrl" id=""><img src="icons/chevron-left.svg" alt=""></button>
+                <div class="cards playlist_card" data-folder_elem="">
+                    <!-- cards -->
+                    <div class="card card_playlists">
+                        <div class="card_img"><img src="Images/card_images/card_image8.jpg" alt=""></div>
+                        <div class="card_title">Rakib</div>
+                        <div class="card_names folder_name_inp">Video_songs/Islamic</div>
+                        <div class="play_button flex-jc-ai_cc"><img src="icons/play.svg" alt=""></div>
+                    </div>
+                    <div class="card card_playlists">
+                        <div class="card_img"><img src="Images/card_images/card_image8.jpg" alt=""></div>
+                        <div class="card_title">Shanto</div>
+                        <div class="card_names folder_name_inp">Video_songs/Trailer</div>
+                        <div class="play_button flex-jc-ai_cc"><img src="icons/play.svg" alt=""></div>
+                    </div>
+                </div>
+
+            </section>
+            <section class="section_local  flex-jc-ai_sa">
+                <div class="r_header flex-jc-ai_sb">
+                    <h2>Trending Now </h2>
+                    <p>Show More</p>
+                </div>
+                 <button class="scrl_btn right_scrl" id=""><img src="icons/chevron-right.svg" alt=""></button>
+                <button class="scrl_btn left_scrl" id=""><img src="icons/chevron-left.svg" alt=""></button>
+                <div class="cards trending">
+                    <!-- cards -->
+                    <!-- <div class="card">
+                        <div class="card_img"><img src="Images/card_images/card_image1.jpg" alt=""></div>
+                        <div class="card_title">Tumi</div>
+                        <div class="card_names">Level Five</div>
+                        <div class="play_button flex-jc-ai_cc"><img src="icons/play.svg" alt=""></div>
+                    </div> -->
+                </div>
+
+            </section>
+
+            <!-- Popular artists -->
+            <section class="section_local  flex-jc-ai_sb">
+                <div class="r_header flex-jc-ai_sb">
+                    <h2>Popular artists</h2>
+                    <p>Show More</p>
+                </div>
+                 <button class="scrl_btn right_scrl" id=""><img src="icons/chevron-right.svg" alt=""></button>
+                <button class="scrl_btn left_scrl" id=""><img src="icons/chevron-left.svg" alt=""></button>
+                <div class="cards artists_card">
+                    <!-- cards -->
+                    <!-- <div class="card">
+                        <div class="artists_img"><img src="Images/artists_images/artists_image1.jpg" alt=""></div>
+                        <div class="card_title">Pritam</div>
+                        <div class="card_names">Artist</div>
+                    </div> -->
+                </div>
+
+            </section>
+
+            <!-- Popular albums and singles -->
+            <section class="section_local  flex-jc-ai_sa">
+                <div class="r_header flex-jc-ai_sb">
+                    <h2>Popular albums and singles</h2>
+                    <p>Show More</p>
+                </div>
+                 <button class="scrl_btn right_scrl" id=""><img src="icons/chevron-right.svg" alt=""></button>
+                <button class="scrl_btn left_scrl" id=""><img src="icons/chevron-left.svg" alt=""></button>
+                <div class="cards popular_a_s">
+                    <!-- cards -->
+                    <!-- <div class="card ">
+                        <div class="card_img"><img src="Images/card_images/card_image1.jpg" alt=""></div>
+                        <div class="card_title">Tumi</div>
+                        <div class="card_names">Level Five</div>
+                    </div> -->
+                </div>
+
+            </section>
+            <!--Popular radio -->
+            <section class="section_local  flex-jc-ai_sa">
+                <div class="r_header flex-jc-ai_sb">
+                    <h2>Popular radio</h2>
+                    <p>Show More</p>
+                </div>
+                <button class="scrl_btn right_scrl" id=""><img src="icons/chevron-right.svg" alt=""></button>
+                <button class="scrl_btn left_scrl" id=""><img src="icons/chevron-left.svg" alt=""></button> 
+                <div class="cards popular_radio">
+                    <!-- cards -->
+                    <!-- <div class="card">
+                        <div class="card_img"><img src="Images/card_images/card_image1.jpg" alt=""></div>
+                        <div class="card_title">Tumi</div>
+                        <div class="card_names">Level Five</div>
+                    </div> -->
+                </div>
+
+            </section>
+            <!-- Featured Charts-->
+            <section class="section_local flex-jc-ai_sa">
+                <div class="r_header flex-jc-ai_sb">
+                    <h2>Featured Charts</h2>
+                    <p>Show More</p>
+                </div>
+                 <button class="scrl_btn right_scrl" id=""><img src="icons/chevron-right.svg" alt=""></button>
+                <button class="scrl_btn left_scrl" id=""><img src="icons/chevron-left.svg" alt=""></button>
+                <div class="cards featured_charts">
+                    <!-- cards -->
+                    <!-- <div class="card">
+                        <div class="card_img"><img src="Images/card_images/card_image1.jpg" alt=""></div>
+                        <div class="card_title">Tumi</div>
+                        <div class="card_names">Level Five</div>
+                    </div> -->
+                </div>
+
+            </section>
+            <!-- Today in Music -->
+            <section class="section_local flex-jc-ai_sa">
+                <div class="r_header flex-jc-ai_sb">
+                    <h2>Today in Music</h2>
+                    <p>Show More</p>
+                </div>
+               <button class="scrl_btn right_scrl" id=""><img src="icons/chevron-right.svg" alt=""></button>
+                <button class="scrl_btn left_scrl" id=""><img src="icons/chevron-left.svg" alt=""></button>  
+                <div class="cards today_music">
+                    <!-- cards -->
+                    <!-- <div class="card">
+                        <div class="card_img"><img src="Images/card_images/card_image1.jpg" alt=""></div>
+                        <div class="card_title">Tumi</div>
+                        <div class="card_names">Level Five</div>
+                    </div> -->
+                </div>
+
+            </section>
+            <footer class="right_footer">
+
+                <div class="h_line"></div>
+
+
+                <div class="rf_items ">
+                    <ul class="rfi_text">
+                        <li>Company</li>
+                        <li>About</li>
+                        <li>Jobs</li>
+                        <li>For the Record</li>
+                    </ul>
+                    <ul class="rfi_text">
+                        <li>Communities</li>
+                        <li>For Artists</li>
+                        <li>Developers</li>
+                        <li>Advertising</li>
+                        <li>Investors</li>
+                        <li>Vendors</li>
+                    </ul>
+
+                    <ul class="rfi_text">
+                        <li>Useful links</li>
+                        <li>Support</li>
+                        <li>Free Mobile App</li>
+                    </ul>
+                    <ul class="rfi_text">
+                        <li>Spotify Plans</li>
+                        <li>Premium Individual</li>
+                        <li>Premium Duo</li>
+                        <li>Premium Family</li>
+                        <li>Premium Student</li>
+                        <li>Spotify Free</li>
+                    </ul>
+
+                    <div class="social_logo flex-jc-ai_sa">
+                        <img src="icons/instagram.svg" alt="">
+                        <img src="icons/twitter.svg" alt="">
+                        <img src="icons/facebook.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="h_line"></div>
+
+                <div class="copyright">&copy; 2025 Spotify AB</div>
+            </footer>
+
+
+
+
+        </div> <!-- right end -->
+
+        <!-- play bar is here  -->
+
+        <div class="play_bar">
+            <!-- <div class="time"></div> -->
+
+            <div class="song_info flex-jc-ai_sb">
+                <div class="song_title_bar"></div>
+                <div class="song_duration"></div>
+            </div>
+            <div class="seekbar ">
+                <div class="circle"></div>
+            </div>
+
+            <div class="song_controls_button flex-jc-ai_sb">
+                <div class="pl_ps flex-jc-ai_sb">
+                    <img id="prev" src="icons/back_song.svg" alt="">
+                    <img id="play" src="icons/playsong.svg" alt="">
+                    <img id="next" src="icons/forward_song.svg" alt="">
+                </div>
+                <div class="vol flex-jc-ai_sb">
+                    <img  id="volume_img" src="icons/volume-audio-svgrepo-com.svg" alt="">
+                    <input type="range" name="volume" id="volume_b">
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- bottom line bar is start form here             -->
+        <div class="bottom-signup flex-jc-ai_sb">
+            <div class="bottom_text ">
+                <p>Preview of Spotify</p>
+                <p>Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.</p>
+            </div>
+
+            <button>Sign Up Free</button>
+
+        </div>
+
+
+    </div>
+
+    <script src="Script/script.js"></script>
+    <script src="Script/reWrite.js"></script>
+</body>
+</html>
